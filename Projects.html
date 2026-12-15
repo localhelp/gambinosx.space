@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projects</title>
+<meta name="claude:search" content="A blank teal desktop page with a single Windows 95 style dialog box titled Projects. The dialog says it is the space for personal projects and has no buttons. Retro Windows 95 look with a navy title bar and grey beveled window.">
+<style>
+  :root {
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    --desktop: #008080;
+    --face: #c0c0c0;
+    --white: #ffffff;
+    --shadow: #808080;
+    --dark: #000000;
+    --title-a: #000080;
+    --title-b: #1084d0;
+    --text: #000000;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --desktop: #008080;
+      --face: #c0c0c0;
+      --text: #000000;
+    }
+  }
+  :root[data-theme="dark"] {
+    --desktop: #008080;
+    --face: #c0c0c0;
+    --text: #000000;
+  }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); height: 100%; }
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    margin: 0;
+    height: 100%;
+    background: var(--desktop);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "MS Sans Serif", "Microsoft Sans Serif", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color: var(--text);
+  }
+  .window {
+    width: min(92vw, 380px);
+    background: var(--face);
+    padding: 3px;
+    border: 1px solid;
+    border-color: var(--face) var(--dark) var(--dark) var(--face);
+    box-shadow:
+      inset 1px 1px 0 var(--white),
+      inset -1px -1px 0 var(--shadow);
+  }
+  .titlebar {
+    background: linear-gradient(90deg, var(--title-a), var(--title-b));
+    color: #fff;
+    font-weight: bold;
+    padding: 3px 4px;
+    font-size: 16px;
+    letter-spacing: 0.2px;
+  }
+  .body {
+    padding: 28px 22px 32px;
+    line-height: 1.35;
+  }
+</style>
+</head>
+<body>
+  <div class="window" role="dialog" aria-labelledby="t">
+    <div class="titlebar" id="t">Projects</div>
+    <div class="body">The space for my personal projects</div>
+  </div>
+</body>
+</html>
